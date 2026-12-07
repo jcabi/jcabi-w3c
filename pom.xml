@@ -35,7 +35,7 @@
     </site>
   </distributionManagement>
   <properties>
-    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
+    <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
   </properties>
   <dependencyManagement>
     <dependencies>
